@@ -11,9 +11,9 @@ function mediaAlunos(alunos) {
     for (let i = 0; i < alunos.length; i++) {
         const aluno = alunos[i];
 
-        if (aluno.nota >= 7 ) {
+        if (aluno.nota >= 7 && aluno.nota <= 10) {
             console.log(`${aluno.nome}: Aprovado`);
-        } else if (aluno.nota <= 6 && aluno.nota > 0) {
+        } else if (aluno.nota >= 0 && aluno.nota < 7) {
             console.log(`${aluno.nome}: Reprovado`);
         } else {
             console.log(`${aluno.nome}: nota invalida`)

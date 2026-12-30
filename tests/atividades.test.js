@@ -53,3 +53,12 @@ test('002 dobra os pares do enunciado sem mudar a lista', () => {
     assert.deepEqual(copia(dobrarPares(numeros)), [4, 8, 12]);
     assert.deepEqual(numeros, [1, 2, 3, 4, 5, 6]);
 });
+
+test('004 aceita toda nota de 0 a 10', () => {
+    const { mediaAlunos, linhas } = carregar('004');
+    linhas.length = 0;
+    mediaAlunos([10, 7, 6.5, 0, -1, 11].map((nota) => ({ nome: String(nota), nota })));
+    assert.deepEqual(linhas, [
+        '10: Aprovado', '7: Aprovado', '6.5: Reprovado', '0: Reprovado', '-1: nota invalida', '11: nota invalida',
+    ]);
+});
