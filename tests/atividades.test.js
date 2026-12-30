@@ -37,3 +37,12 @@ test('007 soma os números, e a soma de nada é zero', () => {
     assert.equal(somarArray([1, 2, 3]), 6);
     assert.equal(somarArray([]), 0);
 });
+
+test('001 retorna a mensagem, com zero anos incluído', () => {
+    const { verificarIdade, linhas } = carregar('001');
+    assert.equal(verificarIdade(17), 'Menor de idade');
+    assert.equal(verificarIdade(18), 'Maior de idade');
+    assert.equal(verificarIdade(0), 'Menor de idade');
+    assert.equal(verificarIdade(-1), 'Idade inválida');
+    assert.deepEqual(linhas, ['Maior de idade']);
+});
