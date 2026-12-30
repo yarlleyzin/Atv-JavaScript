@@ -5,7 +5,11 @@
 // ■ const numeros = [1, 2, 3, 4, 5, 6]; dobrarPares(numeros); ===> Retorna [4, 8, 12] 
 
 
-const numeros = [1, 2, 3, 4, 5, 6, 7, 8]
+function dobrarPares(numeros) {
+    return numeros.filter(num => num % 2 === 0).map(num => num * 2);
+}
 
-const numerosPares = numeros.filter(num => num % 2 == 0).map(num => num * 2);
-console.log(numerosPares)
+
+const numeros = [1, 2, 3, 4, 5, 6, 7, 8];
+
+console.log(dobrarPares(numeros));
