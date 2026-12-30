@@ -5,11 +5,11 @@
 
 function verificarIdade(idade) {
     if (idade >= 18) {
-        console.log("Maior de idade!!!")
-    } else if (idade < 18 && idade > 0) {
-        console.log("Menor de idade!!!")
+        return "Maior de idade";
+    } else if (idade >= 0) {
+        return "Menor de idade";
     } else {
-        console.log("Idade invalida")
+        return "Idade inválida";
     }
 } 
 
