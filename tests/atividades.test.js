@@ -46,3 +46,10 @@ test('001 retorna a mensagem, com zero anos incluído', () => {
     assert.equal(verificarIdade(-1), 'Idade inválida');
     assert.deepEqual(linhas, ['Maior de idade']);
 });
+
+test('002 dobra os pares do enunciado sem mudar a lista', () => {
+    const { dobrarPares } = carregar('002');
+    const numeros = [1, 2, 3, 4, 5, 6];
+    assert.deepEqual(copia(dobrarPares(numeros)), [4, 8, 12]);
+    assert.deepEqual(numeros, [1, 2, 3, 4, 5, 6]);
+});
