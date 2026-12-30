@@ -20,6 +20,12 @@ With [Node.js](https://nodejs.org) installed:
 node atividade001.js
 ```
 
+The tests need Node.js 20 or later:
+
+```bash
+node --test
+```
+
 ---
 
 **Em português:** sete exercícios de fundamentos de JavaScript, cada um com o enunciado no início do arquivo.
